@@ -1,5 +1,5 @@
 ('C:\\Users\\OMAR '
- 'TORRES\\Desktop\\Entregas_2025\\MetodosNuméricos\\simulador_temperatura\\simulador\\build\\main\\PYZ-00.pyz',
+ 'TORRES\\Documents\\Proyecto_Simulador\\simulador_temperatura\\simulador\\build\\main\\PYZ-00.pyz',
  [('PIL',
    'C:\\Users\\OMAR '
    'TORRES\\Documents\\Proyecto_Simulador\\venv\\Lib\\site-packages\\PIL\\__init__.py',
@@ -481,12 +481,12 @@
   ('config.Variables_Horno', '-', 'PYMODULE'),
   ('config.Variables_Horno.horno_config',
    'C:\\Users\\OMAR '
-   'TORRES\\Desktop\\Entregas_2025\\MetodosNuméricos\\simulador_temperatura\\simulador\\config\\Variables_Horno\\horno_config.py',
+   'TORRES\\Documents\\Proyecto_Simulador\\simulador_temperatura\\simulador\\config\\Variables_Horno\\horno_config.py',
    'PYMODULE'),
   ('config.Variables_Pid', '-', 'PYMODULE'),
   ('config.Variables_Pid.pid_config',
    'C:\\Users\\OMAR '
-   'TORRES\\Desktop\\Entregas_2025\\MetodosNuméricos\\simulador_temperatura\\simulador\\config\\Variables_Pid\\pid_config.py',
+   'TORRES\\Documents\\Proyecto_Simulador\\simulador_temperatura\\simulador\\config\\Variables_Pid\\pid_config.py',
    'PYMODULE'),
   ('configparser',
    'C:\\Program Files\\Python311\\Lib\\configparser.py',
@@ -1459,11 +1459,11 @@
   ('modelo', '-', 'PYMODULE'),
   ('modelo.horno',
    'C:\\Users\\OMAR '
-   'TORRES\\Desktop\\Entregas_2025\\MetodosNuméricos\\simulador_temperatura\\simulador\\modelo\\horno.py',
+   'TORRES\\Documents\\Proyecto_Simulador\\simulador_temperatura\\simulador\\modelo\\horno.py',
    'PYMODULE'),
   ('modelo.pid',
    'C:\\Users\\OMAR '
-   'TORRES\\Desktop\\Entregas_2025\\MetodosNuméricos\\simulador_temperatura\\simulador\\modelo\\pid.py',
+   'TORRES\\Documents\\Proyecto_Simulador\\simulador_temperatura\\simulador\\modelo\\pid.py',
    'PYMODULE'),
   ('mpl_toolkits', '-', 'PYMODULE'),
   ('mpl_toolkits.mplot3d',
@@ -3942,61 +3942,61 @@
   ('utils', '-', 'PYMODULE'),
   ('utils.flujo',
    'C:\\Users\\OMAR '
-   'TORRES\\Desktop\\Entregas_2025\\MetodosNuméricos\\simulador_temperatura\\simulador\\utils\\flujo.py',
+   'TORRES\\Documents\\Proyecto_Simulador\\simulador_temperatura\\simulador\\utils\\flujo.py',
    'PYMODULE'),
   ('utils.funciones_auxiliares', '-', 'PYMODULE'),
   ('utils.funciones_auxiliares.alarma',
    'C:\\Users\\OMAR '
-   'TORRES\\Desktop\\Entregas_2025\\MetodosNuméricos\\simulador_temperatura\\simulador\\utils\\funciones_auxiliares\\alarma.py',
+   'TORRES\\Documents\\Proyecto_Simulador\\simulador_temperatura\\simulador\\utils\\funciones_auxiliares\\alarma.py',
    'PYMODULE'),
   ('utils.funciones_auxiliares.calculo_windout',
    'C:\\Users\\OMAR '
-   'TORRES\\Desktop\\Entregas_2025\\MetodosNuméricos\\simulador_temperatura\\simulador\\utils\\funciones_auxiliares\\calculo_windout.py',
+   'TORRES\\Documents\\Proyecto_Simulador\\simulador_temperatura\\simulador\\utils\\funciones_auxiliares\\calculo_windout.py',
    'PYMODULE'),
   ('utils.funciones_error', '-', 'PYMODULE'),
   ('utils.funciones_error.errores',
    'C:\\Users\\OMAR '
-   'TORRES\\Desktop\\Entregas_2025\\MetodosNuméricos\\simulador_temperatura\\simulador\\utils\\funciones_error\\errores.py',
+   'TORRES\\Documents\\Proyecto_Simulador\\simulador_temperatura\\simulador\\utils\\funciones_error\\errores.py',
    'PYMODULE'),
   ('utils.perturbador',
    'C:\\Users\\OMAR '
-   'TORRES\\Desktop\\Entregas_2025\\MetodosNuméricos\\simulador_temperatura\\simulador\\utils\\perturbador.py',
+   'TORRES\\Documents\\Proyecto_Simulador\\simulador_temperatura\\simulador\\utils\\perturbador.py',
    'PYMODULE'),
   ('utils.potencia_electrica', '-', 'PYMODULE'),
   ('utils.potencia_electrica.angulo_conduccion',
    'C:\\Users\\OMAR '
-   'TORRES\\Desktop\\Entregas_2025\\MetodosNuméricos\\simulador_temperatura\\simulador\\utils\\potencia_electrica\\angulo_conduccion.py',
+   'TORRES\\Documents\\Proyecto_Simulador\\simulador_temperatura\\simulador\\utils\\potencia_electrica\\angulo_conduccion.py',
    'PYMODULE'),
   ('utils.var_horno',
    'C:\\Users\\OMAR '
-   'TORRES\\Desktop\\Entregas_2025\\MetodosNuméricos\\simulador_temperatura\\simulador\\utils\\var_horno.py',
+   'TORRES\\Documents\\Proyecto_Simulador\\simulador_temperatura\\simulador\\utils\\var_horno.py',
    'PYMODULE'),
   ('utils.var_pid',
    'C:\\Users\\OMAR '
-   'TORRES\\Desktop\\Entregas_2025\\MetodosNuméricos\\simulador_temperatura\\simulador\\utils\\var_pid.py',
+   'TORRES\\Documents\\Proyecto_Simulador\\simulador_temperatura\\simulador\\utils\\var_pid.py',
    'PYMODULE'),
   ('uuid', 'C:\\Program Files\\Python311\\Lib\\uuid.py', 'PYMODULE'),
   ('visualizacion', '-', 'PYMODULE'),
   ('visualizacion.grafico_pid',
    'C:\\Users\\OMAR '
-   'TORRES\\Desktop\\Entregas_2025\\MetodosNuméricos\\simulador_temperatura\\simulador\\visualizacion\\grafico_pid.py',
+   'TORRES\\Documents\\Proyecto_Simulador\\simulador_temperatura\\simulador\\visualizacion\\grafico_pid.py',
    'PYMODULE'),
   ('visualizacion.imagen_termica',
    'C:\\Users\\OMAR '
-   'TORRES\\Desktop\\Entregas_2025\\MetodosNuméricos\\simulador_temperatura\\simulador\\visualizacion\\imagen_termica.py',
+   'TORRES\\Documents\\Proyecto_Simulador\\simulador_temperatura\\simulador\\visualizacion\\imagen_termica.py',
    'PYMODULE'),
   ('visualizacion.menu',
    'C:\\Users\\OMAR '
-   'TORRES\\Desktop\\Entregas_2025\\MetodosNuméricos\\simulador_temperatura\\simulador\\visualizacion\\menu.py',
+   'TORRES\\Documents\\Proyecto_Simulador\\simulador_temperatura\\simulador\\visualizacion\\menu.py',
    'PYMODULE'),
   ('visualizacion.pantalla_vienvenida', '-', 'PYMODULE'),
   ('visualizacion.pantalla_vienvenida.pantalla',
    'C:\\Users\\OMAR '
-   'TORRES\\Desktop\\Entregas_2025\\MetodosNuméricos\\simulador_temperatura\\simulador\\visualizacion\\pantalla_vienvenida\\pantalla.py',
+   'TORRES\\Documents\\Proyecto_Simulador\\simulador_temperatura\\simulador\\visualizacion\\pantalla_vienvenida\\pantalla.py',
    'PYMODULE'),
   ('visualizacion.tabla_live',
    'C:\\Users\\OMAR '
-   'TORRES\\Desktop\\Entregas_2025\\MetodosNuméricos\\simulador_temperatura\\simulador\\visualizacion\\tabla_live.py',
+   'TORRES\\Documents\\Proyecto_Simulador\\simulador_temperatura\\simulador\\visualizacion\\tabla_live.py',
    'PYMODULE'),
   ('webbrowser',
    'C:\\Program Files\\Python311\\Lib\\webbrowser.py',

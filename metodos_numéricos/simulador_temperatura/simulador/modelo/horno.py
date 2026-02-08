@@ -5,7 +5,6 @@ import math
 # dT/dt = -(1/TAU)*(T - T_AMB) + (K/TAU)*u
 # donde B = K/TAU
 
-3 #Euler
 def simular_horno(T_actual, u):
     try:
         TAU = var.TAU
@@ -24,7 +23,7 @@ def simular_horno(T_actual, u):
     return T_nuevo
 
 # metodo heun
-def simular_horno_heun(T_actual, u):
+def simular_horno1(T_actual, u):
     try:
         TAU = var.TAU
         if TAU == 0:
@@ -53,36 +52,3 @@ def simular_horno_heun(T_actual, u):
         T_nuevo = T_actual
 
     return T_nuevo
-
-#Runge Kutta 4
-def simular_horno_runge(T_actual, u):
-    try:
-        TAU = var.TAU
-        if TAU == 0:
-            TAU = 1e-6  # evita división por cero
-
-        # Paso de integración
-        h = var.DT
-
-        # Definimos la función derivada
-        def f(T, u):
-            return (1 / TAU) * (var.T_AMB - T) + var.B * u
-
-        # Cálculo de las pendientes
-        k1 = f(T_actual, u)
-        k2 = f(T_actual + 0.5 * h * k1, u)
-        k3 = f(T_actual + 0.5 * h * k2, u)
-        k4 = f(T_actual + h * k3, u)
-
-        # Actualización de la temperatura
-        T_nuevo = T_actual + (h / 6) * (k1 + 2*k2 + 2*k3 + k4)
-
-        # Validación numérica
-        if math.isnan(T_nuevo) or math.isinf(T_nuevo):
-            T_nuevo = T_actual
-
-    except Exception:
-        T_nuevo = T_actual
-
-    return T_nuevo
-

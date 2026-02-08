@@ -37,8 +37,8 @@ def actualizar_grafica_termica(fig, ax, barra, temperatura):
 
 def obtener_color_termico(temp):
     
-    temp_min = 30
-    temp_max = 1200
+    temp_min = 0
+    temp_max = 1500
 
     norm = mcolors.Normalize(vmin=temp_min, vmax=temp_max)
     cmap = cm.get_cmap('plasma')  # Otras opciones: 'turbo', 'plasma', 'hot', 'infierno'
@@ -61,7 +61,7 @@ def configurar_imagen_termica():
     ax.set_ylabel("Tiempo")
     return fig, ax
 
-def actualizar_imagen_termica(fig, ax, temp):
+def actualizar_imagen_termica1(fig, ax, temp):
    
     global _historial_colores
 
@@ -74,6 +74,33 @@ def actualizar_imagen_termica(fig, ax, temp):
     ax.set_title("Evolución del Color Térmico del Horno")
     ax.set_xlabel("Sensor fijo")
     ax.set_ylabel("Tiempo")
+    fig.canvas.draw()
+    fig.canvas.flush_events()
+    
+def actualizar_imagen_termica(fig, ax, temp):
+
+    global _historial_colores
+
+    color = obtener_color_termico(temp)
+    _historial_colores.append([color])
+    matriz = np.array(_historial_colores)
+
+    ax.clear()
+
+    t_final = (len(_historial_colores) - 1) * var.DT
+
+    ax.imshow(
+        matriz,
+        aspect='auto',
+        origin='lower',
+        extent=[0, 1, 0, t_final]
+    )
+
+    ax.set_title("Evolución del Color Térmico del Horno")
+    ax.set_xlabel("Sensor fijo")
+    ax.set_ylabel("Tiempo (s)")
+    ax.set_xticks([])
+
     fig.canvas.draw()
     fig.canvas.flush_events()
     
